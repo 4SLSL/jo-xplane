@@ -1,0 +1,8 @@
+Jo X-Plane plugin and bridge for X-Dispatch.
+
+The X-Plane plugin sources under `vendor/JoinFS/JoinFS-XP/` are derived from
+[JoinFS](https://github.com/omx5o/JoinFS) (GPL-3.0). See `vendor/JoinFS/Licence.txt`.
+
+The bridge server under `bridge/` is MIT-licensed (see `bridge/LICENSE`).
+
+When distributing built `.xpl` binaries compiled from JoinFS sources, GPL-3.0 applies.

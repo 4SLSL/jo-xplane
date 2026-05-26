@@ -1,0 +1,3 @@
+[submodule "vendor/JoinFS"]
+	path = vendor/JoinFS
+	url = https://github.com/omx5o/JoinFS.git

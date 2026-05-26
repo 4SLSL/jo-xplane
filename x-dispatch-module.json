@@ -1,0 +1,14 @@
+{
+  "id": "jo",
+  "name": "Jo multiplayer",
+  "version": "1.0.0",
+  "description": "JoinFS session traffic on the X-Dispatch map (X-Plane plugin + local bridge)",
+  "author": "4SLSL",
+  "minAppVersion": "1.9.1a",
+  "kind": "external",
+  "contributions": {
+    "settingsTabs": [{ "tabId": "jo", "labelKey": "modules.jo.settingsTab" }],
+    "toolbarToggles": [{ "toggleId": "jo-traffic" }],
+    "mapHooks": [{ "hookId": "jo-traffic" }]
+  }
+}
