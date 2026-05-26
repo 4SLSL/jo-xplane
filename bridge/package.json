@@ -1,5 +1,5 @@
 {
-  "name": "jo-bridge",
+  "name": "jfs4xd-bridge",
   "version": "1.0.0",
   "private": true,
   "description": "HTTP bridge between JoinFS session traffic and X-Dispatch",

@@ -1,6 +1,6 @@
-# Jo bridge HTTP API
+# JFS4XD bridge HTTP API
 
-Consumed by [X-Dispatch](https://github.com/4SLSL/x-dispatch) module `jo` (map overlay).
+Consumed by [X-Dispatch](https://github.com/4SLSL/x-dispatch) module `jfs4xd` (map overlay).
 
 Default: `http://127.0.0.1:9570`
 

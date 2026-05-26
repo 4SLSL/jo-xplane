@@ -1,6 +1,6 @@
-# Jo bridge
+# JFS4XD bridge
 
-Small HTTP server for the X-Dispatch **Jo** module.
+Small HTTP server for the X-Dispatch **JFS4XD** module.
 
 ```bash
 npm start

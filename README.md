@@ -1,6 +1,6 @@
-# Jo — X-Plane plugin & bridge for X-Dispatch
+# JFS4XD — X-Plane plugin & bridge for X-Dispatch
 
-Affiche le trafic **JoinFS** sur la carte [X-Dispatch](https://github.com/4SLSL/x-dispatch) (module communautaire `jo`).
+Affiche le trafic **JoinFS** sur la carte [X-Dispatch](https://github.com/4SLSL/x-dispatch) (module communautaire `jfs4xd`).
 
 ## Composants
 
@@ -24,7 +24,7 @@ Affiche le trafic **JoinFS** sur la carte [X-Dispatch](https://github.com/4SLSL/
    cd bridge && npm start
    ```
 4. Lancer **JoinFS**, rejoindre une session, **X-Plane** en vol.
-5. Dans **X-Dispatch** : Réglages → Modules → activer **Jo** → calque « Session Jo ».
+5. Dans **X-Dispatch** : Réglages → Modules → activer **JFS4XD** → calque « Session JFS4XD ».
 
 ## Licence
 

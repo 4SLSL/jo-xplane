@@ -1,5 +1,5 @@
 /**
- * Jo bridge — HTTP API for X-Dispatch.
+ * JFS4XD bridge — HTTP API for X-Dispatch.
  *
  * v1: in-memory store updated via POST /v1/ingest (for JoinFS integration).
  * Run alongside JoinFS until the client pushes aircraft positions here.
@@ -88,7 +88,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`Jo bridge listening on http://${HOST}:${PORT}`);
+  console.log(`JFS4XD bridge listening on http://${HOST}:${PORT}`);
   console.log('  GET  /v1/status');
   console.log('  GET  /v1/aircraft');
   console.log('  POST /v1/ingest  (JoinFS integration hook)');
